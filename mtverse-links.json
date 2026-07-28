@@ -1,0 +1,125 @@
+{
+  "repository": "arunmvp/shadcn-dashboard-template",
+  "mtverse": "https://www.mtverse.dev",
+  "uiLibrary": "https://ui.mtverse.dev",
+  "sourcePolicy": "preview-only-no-source-code",
+  "templates": [
+    {
+      "title": "Lumière - Premium Fullstack Ecommerce Platform",
+      "slug": "lumiere-ecommerce",
+      "category": "Ecommerce",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/lumiere-ecommerce",
+      "download": "https://www.mtverse.dev/templates/lumiere-ecommerce",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/lumiere-ecommerce/Screenshot-2026-06-29-165516-7600440163.png"
+    },
+    {
+      "title": "Mat Dash Next.js Admin Dashboard Template",
+      "slug": "mat-dash-nextjs-admin-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/mat-dash-nextjs-admin-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/mat-dash-nextjs-admin-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/mat-dash-nextjs-admin-dashboard-template/mat-dash-nextjs-admin-dashboard-template-5590399037.png"
+    },
+    {
+      "title": "MT Box Enterprise Next.js SaaS Admin Dashboard Template",
+      "slug": "mt-box-enterprise-nextjs-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/mt-box-enterprise-nextjs-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/mt-box-enterprise-nextjs-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/mt-box-enterprise-nextjs-dashboard-template/mt-box-enterprise-nextjs-dashboard-template-0406654103.png"
+    },
+    {
+      "title": "MTVerse Modular AI SaaS Next.js Dashboard Template",
+      "slug": "mtverse-modular-nextjs-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/mtverse-modular-nextjs-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/mtverse-modular-nextjs-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/mtverse-modular-nextjs-dashboard-template/mtverse-modular-nextjs-dashboard-template-1794492769.png"
+    },
+    {
+      "title": "Nexus CMS Premium Next.js Admin Dashboard Template",
+      "slug": "nexus-cms-premium-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/nexus-cms-premium-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/nexus-cms-premium-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/nexus-cms-premium-dashboard-template/nexus-cms-premium-dashboard-template-8610357249.png"
+    },
+    {
+      "title": "Nimbus Pro Premium Next.js Admin Dashboard UI Kit",
+      "slug": "nimbus-pro",
+      "category": "Dashboard Kits",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/nimbus-pro",
+      "download": "https://www.mtverse.dev/templates/nimbus-pro",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/nimbus-pro/Screenshot-2026-06-30-183227-3149009993.png"
+    },
+    {
+      "title": "NexusGrid Premium Next.js Admin Dashboard UI Kit",
+      "slug": "nexusgrid-premium-admin-dashboard",
+      "category": "Dashboard Kits",
+      "price": "$20",
+      "preview": "https://www.mtverse.dev/preview/nexusgrid-premium-admin-dashboard",
+      "download": "https://www.mtverse.dev/templates/nexusgrid-premium-admin-dashboard",
+      "image": "https://www.mtverse.dev/template-previews/nexusgrid-premium-admin-dashboard.png"
+    },
+    {
+      "title": "PagePulse Premium SaaS Landing Template",
+      "slug": "pagepulse",
+      "category": "Landing Pages",
+      "price": "$20",
+      "preview": "https://www.mtverse.dev/preview/pagepulse",
+      "download": "https://www.mtverse.dev/templates/pagepulse",
+      "image": "https://www.mtverse.dev/template-previews/pagepulse.png"
+    },
+    {
+      "title": "Pipeline Pilot Premium Sales Operations Dashboard Template",
+      "slug": "pipeline-pilot-production",
+      "category": "Dashboard Kits",
+      "price": "$20",
+      "preview": "https://www.mtverse.dev/preview/pipeline-pilot-production",
+      "download": "https://www.mtverse.dev/templates/pipeline-pilot-production",
+      "image": "https://www.mtverse.dev/template-previews/pipeline-pilot-production.png"
+    },
+    {
+      "title": "Planna Premium Project Management Dashboard Template",
+      "slug": "planna-dashboard",
+      "category": "Dashboard Kits",
+      "price": "$20",
+      "preview": "https://www.mtverse.dev/preview/planna-dashboard",
+      "download": "https://www.mtverse.dev/templates/planna-dashboard",
+      "image": "https://www.mtverse.dev/template-previews/planna-dashboard.png"
+    },
+    {
+      "title": "SentinelGrid Premium SRE Observability Dashboard Template",
+      "slug": "sentinelgrid",
+      "category": "Dashboard Kits",
+      "price": "$20",
+      "preview": "https://www.mtverse.dev/preview/sentinelgrid",
+      "download": "https://www.mtverse.dev/templates/sentinelgrid",
+      "image": "https://www.mtverse.dev/template-previews/sentinelgrid.png"
+    },
+    {
+      "title": "Velora Pro Next.js Admin Dashboard Template",
+      "slug": "velora-admin-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "$20",
+      "preview": "https://www.mtverse.dev/preview/velora-admin-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/velora-admin-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/velora-admin-dashboard-template/velora-admin-dashboard-template-1842759603.png"
+    },
+    {
+      "title": "Ooster Premium UX Research Product Analytics Dashboard Template",
+      "slug": "ooster",
+      "category": "Dashboard Kits",
+      "price": "$52",
+      "preview": "https://www.mtverse.dev/preview/ooster",
+      "download": "https://www.mtverse.dev/templates/ooster",
+      "image": "https://www.mtverse.dev/template-previews/ooster.png"
+    }
+  ]
+}
